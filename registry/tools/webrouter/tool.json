@@ -1,0 +1,52 @@
+{
+  "$schema": "https://public-agents.com/schemas/tool.schema.json",
+  "schemaVersion": 1,
+  "slug": "webrouter",
+  "name": "WebRouter",
+  "kind": "open-source",
+  "status": "active",
+  "summary": "An open-source Python library and MCP server that puts one typed interface in front of many web APIs: search, extract, answer, research and browser sessions. Each call behaves the same whichever backend serves it. Search and extract work with no API key; each provider key the user adds unlocks more backends and fallbacks.",
+  "vendor": {
+    "name": "Nimble",
+    "url": "https://www.nimbleway.com/",
+    "kind": "organization"
+  },
+  "license": "Apache-2.0",
+  "pricing": "open-source",
+  "agentAccess": {
+    "noAccountNeeded": true,
+    "auth": "none",
+    "notes": "Installed from PyPI (webrouter 0.18.0) and run locally. Measured 2026-12-09 with no keys, an empty HOME and no .env: search returned three results and extract returned the page. Research, browse and cloud browsers need at least one provider key, billed by that provider."
+  },
+  "surfaces": {
+    "homepage": "https://webrouter.net/",
+    "docs": "https://docs.webrouter.net/",
+    "llmsTxt": "https://docs.webrouter.net/llms.txt",
+    "skills": [
+      "https://github.com/Nimbleway/webrouter/blob/main/skills/web-router/SKILL.md"
+    ],
+    "source": "https://github.com/Nimbleway/webrouter"
+  },
+  "social": {
+    "github": "Nimbleway"
+  },
+  "domains": [
+    "webrouter.net"
+  ],
+  "maintainers": [
+    {
+      "github": "yogev-nimble"
+    }
+  ],
+  "provenance": "vendor",
+  "jobs": [
+    {
+      "job": "eng.retrieve-reference-context",
+      "summary": "extract() fetches a library's documentation page (or, with the extract extra, a PDF or Office file) and returns it as text inside the agent's turn; search() finds the current page first. Both run with no API key.",
+      "source": "https://docs.webrouter.net/"
+    }
+  ],
+  "created": "2026-12-09",
+  "updated": "2026-12-09",
+  "version": 1
+}
